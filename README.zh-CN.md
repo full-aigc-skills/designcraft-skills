@@ -1,6 +1,10 @@
 # designcraft 独立技能
 
-本地开发版本 `0.1.0-dev.1`，固定原生 CLI `0.2.1`。已实现六项自包含技能、明确技能职责和路由样例、带摘要的首次安装入口、原生命令目录和单会话计划转换。**尚未发布，未完成当前原生与创作验收；宿主发现及只读模型路由在记录的内置 CLI/模型组合通过。**
+## v0.1.0-dev.2
+
+技能补充中文任务、输入检查、失败恢复、脱敏交接和可复核的示例。独立技能的安装、工具可用性与实际任务交付分别核实。
+
+开发版本 `0.1.0-dev.2`，固定原生 CLI `0.2.1`。已实现六项自包含技能、明确技能职责和路由样例、带摘要的首次安装入口、原生命令目录和单会话计划转换。**当前原生与创作验收仍待完成。以往的宿主发现及只读模型路由仅适用于当时记录的版本。**
 
 | 技能 | 职责 |
 |---|---|
@@ -51,7 +55,7 @@ python3 -I -B scripts/evidence_freshness.py evidence-manifest.json
 - ArtCraft三领域协议映射、依赖与版本交接、选择性重建及移动交付。
 - 其他平台、完整GUI／真实RAW／签名加密等各自适用能力的验收。
 
-开发候选源码已推送至[公开 GitHub 仓库](https://github.com/full-aigc-skills/designcraft-skills)的 `main` 分支。版本标签、GitHub Release 和技能市场发行尚未创建；必要的原生、创作与发行验收未完成前不会登记为正式发行。[架构](docs/architecture.zh-CN.md)与`project-status.json`记录当前边界。
+开发候选源码已推送至[公开 GitHub 仓库](https://github.com/full-aigc-skills/designcraft-skills)的 `main` 分支。开发版标签与技能市场登记分开核实，必要的原生、创作与发行验收未完成前不会登记为正式发行。[架构](docs/architecture.zh-CN.md)与`project-status.json`记录当前边界。
 
 ## 场景技能开发候选
 

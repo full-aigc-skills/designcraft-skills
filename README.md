@@ -1,6 +1,10 @@
 # designcraft standalone skills
 
-Local development version `0.1.0-dev.1`, pinned native CLI `0.2.1`. Six independently usable skills define scoped routing, side effects, recovery and acceptance boundaries, alongside checksum-verified bootstrap, argv launcher, live command discovery and a single-session plan gateway. **Unpublished; native and creative acceptance are pending; host discovery and read-only model routing passed for bundled Codex CLI 0.162.0-alpha.2 / gpt-6-astra / macOS arm64.**
+## v0.1.0-dev.2
+
+The skills include Chinese task examples, input checks, recovery steps and review criteria. Verify installation, tool availability and the requested output separately. The CLI and MCP runtime versions are unchanged.
+
+Development version `0.1.0-dev.2`, pinned native CLI `0.2.1`. Six independently usable skills define scoped routing, side effects, recovery and acceptance boundaries, alongside checksum-verified bootstrap, argv launcher, live command discovery and a single-session plan gateway. **Native and creative acceptance remain open. Earlier host discovery and read-only model routing passed for bundled Codex CLI 0.162.0-alpha.2 / gpt-6-astra / macOS arm64.**
 
 Skills: `designcraft-cli`, `designcraft-cli-document`, `designcraft-cli-export`, `designcraft-cli-layout`, `designcraft-cli-setup`, `designcraft-use`.
 
@@ -12,7 +16,7 @@ Online invocation may install the pinned CLI and requires corresponding authoriz
 
 Validate locally with `python3 -I -B scripts/validate_package.py` and `python3 -I -B -m unittest discover -s tests -v`. These checks do not execute native programs.
 
-Optimization specifications and tasks are recorded in [the OpenSpec change](openspec/changes/harden-designcraft-skill-workflows/proposal.md); implementation is in progress. The development candidate is published on [GitHub](https://github.com/full-aigc-skills/designcraft-skills) on `main`. Native cold starts, full native interfaces, editable-project reopen/revision, source release pinning, native dispatch in the host, ArtCraft integration and final creative acceptance remain open. No version tag, GitHub Release or marketplace release has been created. See [architecture](docs/architecture.md) and `project-status.json`.
+Optimization specifications and tasks are recorded in [the OpenSpec change](openspec/changes/harden-designcraft-skill-workflows/proposal.md); implementation is in progress. The development candidate is published on [GitHub](https://github.com/full-aigc-skills/designcraft-skills) on `main`. Native cold starts, full native interfaces, editable-project reopen/revision, source release pinning, native dispatch in the host, ArtCraft integration and final creative acceptance remain open. Check the development tag and release separately from marketplace availability. See [architecture](docs/architecture.md) and `project-status.json`.
 
 ## 场景技能开发候选
 

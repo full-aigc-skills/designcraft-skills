@@ -4,39 +4,39 @@
   "skills": [
     {
       "name": "designcraft-editor",
-      "sha256": "fcb6d3f69bff92f2130dabbf17580a1bb72faf2e6479b255d757a83dfc3c12a2"
+      "sha256": "166f86bc304548e54c02c22dbdab41ed8c5bef7c1bb53ecde0b6c65ee2154806"
     },
     {
       "name": "designcraft-brochure",
-      "sha256": "8a82d3b94d50765f17c7b04fa243d6017bf54b932fb931a801a9e58e7f38153d"
+      "sha256": "c0a82a1a02cda10930e697acece965d59617906e33d24449f19da748b59f88f7"
     },
     {
       "name": "designcraft-catalog",
-      "sha256": "48461d9cf24175ddefec0f78382a8afc5e2bc4341d58245d253e855accbab8d1"
+      "sha256": "faca86272ed78ac1a1f00e0d3f5feb332a874fd0354536b51ec67e7c32e376a4"
     },
     {
       "name": "designcraft-newsletter",
-      "sha256": "8c87e51eaf00c7609f19be26d06fbba0dc4547ea4f13a21f839ed7c134ae5ba4"
+      "sha256": "1981735acf3b9379206d60134a11b31d1b6313402ba998cc925c3ee4eb03037a"
     },
     {
       "name": "designcraft-poster-layout",
-      "sha256": "82592e3f79be07d736959298f17442fd97a8051e45df9521e97d7a17db1900f0"
+      "sha256": "06edf8f643fbea19c5e3a728143c3cb6848bff78198fa6050d11f35e57e94b8c"
     },
     {
       "name": "designcraft-long-document",
-      "sha256": "177fea87965459bc58ec4694c839b786ee2caf06b5a8bc9e4817e288ae8652df"
+      "sha256": "4afac45a03cae4d161e8c262c2a0dacfd92b4a54ff60362e484e9736db65f036"
     },
     {
       "name": "designcraft-print-preflight",
-      "sha256": "99c08fc7677e938dd6f27fffe4492cb57ff43db5b481f4c6a3dd24bdc51b1f09"
+      "sha256": "ecc84eb81c9e86d56a0ee3d6a2b52f5151f1fa5f0b19b3bec6e4a6585cb2b5bf"
     },
     {
       "name": "designcraft-scenario-playbooks",
-      "sha256": "91150e81c83e90771c2b88bb39c073cfbf7b1b4222afdcb09cb9390732671574"
+      "sha256": "a9f7400b1c687774cf647cd810187b8ce576520b5d5e73f5e0cb35c1e7ec1998"
     },
     {
       "name": "designcraft-data-merge-badges",
-      "sha256": "99bc34a725382cc80442348ac90e7bfc63e3726cddbf84fcf836e2df35f92b59"
+      "sha256": "c1be933e6e1ef7e6822587fbe6b423a3872f8ae803a399be8fb2f4dd6a34ac94"
     }
   ]
 }
