@@ -1,6 +1,6 @@
 {
   "domain": "designcraft",
-  "version": "0.1.0-dev.2",
+  "version": "0.1.0-dev.3",
   "nativeVersion": "0.2.1",
   "skills": [
     "designcraft-cli",
@@ -11,6 +11,6 @@
     "designcraft-use"
   ],
   "sourceStatus": "published-release",
-  "releaseTag": "v0.1.0-dev.2",
+  "releaseTag": "v0.1.0-dev.3",
   "repository": "https://github.com/full-aigc-skills/designcraft-skills"
 }

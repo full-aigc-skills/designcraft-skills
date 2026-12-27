@@ -1,14 +1,18 @@
 # designcraft standalone skills
 
+## v0.1.0-dev.3
+
+Specific layout tasks can match their own entry points automatically. General requests still use the routing skill.
+
 ## v0.1.0-dev.2
 
 The skills include Chinese task examples, input checks, recovery steps and review criteria. Verify installation, tool availability and the requested output separately. The CLI and MCP runtime versions are unchanged.
 
-Development version `0.1.0-dev.2`, pinned native CLI `0.2.1`. Six independently usable skills define scoped routing, side effects, recovery and acceptance boundaries, alongside checksum-verified bootstrap, argv launcher, live command discovery and a single-session plan gateway. **Native and creative acceptance remain open. Earlier host discovery and read-only model routing passed for bundled Codex CLI 0.162.0-alpha.2 / gpt-6-astra / macOS arm64.**
+Development version `0.1.0-dev.3`, pinned native CLI `0.2.1`. Six independently usable skills define scoped routing, side effects, recovery and acceptance boundaries, alongside checksum-verified bootstrap, argv launcher, live command discovery and a single-session plan gateway. **Native and creative acceptance remain open. Earlier host discovery and read-only model routing passed for bundled Codex CLI 0.162.0-alpha.2 / gpt-6-astra / macOS arm64.**
 
 Skills: `designcraft-cli`, `designcraft-cli-document`, `designcraft-cli-export`, `designcraft-cli-layout`, `designcraft-cli-setup`, `designcraft-use`.
 
-`skill-routing.json` captures default, explicit single-purpose and unrelated request examples. Nine actual read-only model-routing cases passed in the recorded host; native dispatch and other host/model combinations remain unverified.
+`skill-routing.json` captures default, single-purpose and unrelated request examples. Nine actual read-only model-routing cases passed in the recorded host; native dispatch and other host/model combinations remain unverified.
 
 Use the directory of the SKILL.md actually loaded by the host. Every skill carries its own Python resources; siblings and global CLI paths are unnecessary. Python 3.11+ and macOS arm64 are the current target. `scripts/commands.py list/describe/check/run/receipt` discovers native interfaces and compiles plans. PrintCraft schemas are validated only within the documented supported subset; textual LightCraft/DesignCraft parameter guidance is not a machine schema. A zero native exit requires output review; unknown outcomes are not replayed.
 

@@ -41,7 +41,7 @@ class PackageContract(unittest.TestCase):
         return module.validate()
 
     def test_codex_invocation_policy_rejects_missing_or_ambiguous_values(self):
-        for name, value in (('designcraft-use', 'false'), ('designcraft-cli-export', 'true'), ('designcraft-cli', '"false"'), ('designcraft-cli-layout', 'False'), ('designcraft-cli-document', 'false\n  allow_implicit_invocation: true'), ('designcraft-cli-setup', None)):
+        for name, value in (('designcraft-use', 'false'), ('designcraft-cli-export', 'false'), ('designcraft-cli', '"false"'), ('designcraft-cli-layout', 'False'), ('designcraft-cli-document', 'false\n  allow_implicit_invocation: true'), ('designcraft-cli-setup', None)):
             with self.subTest(skill=name, value=value), tempfile.TemporaryDirectory() as temp:
                 fixture=Path(temp)/'package';shutil.copytree(ROOT,fixture,ignore=shutil.ignore_patterns('openspec','__pycache__','.DS_Store'))
                 path=fixture/'skills'/name/'agents/openai.yaml';path.parent.mkdir(exist_ok=True)
